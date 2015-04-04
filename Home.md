@@ -2,7 +2,7 @@ Welcome to the ghostylink wiki!
 
 # HowTo: Begin the project
 
-## Basic command lists
+## Basic commands list
 
 ### Generate a migration file
 `sudo bin/cake bake migration CreateLinks title:string content:text created modified`
