@@ -10,6 +10,6 @@ Welcome to the ghostylink wiki!
 ### Launch the migration: create table in database
 `sudo bin/cake migrations migrate`
 
-### Generate model, controller and template + tests for Links
+### Generate model, controller and template + tests
 `sudo bin/cake bake all links`
 
