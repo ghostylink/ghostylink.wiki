@@ -13,3 +13,8 @@ Welcome to the ghostylink wiki!
 ### Generate model, controller and template + tests
 `sudo bin/cake bake all links`
 
+### Launch tests
+`vendor/bin/phpunit`
+
+### Launch tests + code coverage
+`vendor/bin/phpunit --coverage-html webroot/coverage`
