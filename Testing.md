@@ -1,5 +1,7 @@
 # Tests description
 # Launch tests
+## Curent tests results
+
 ## Unit tests
 ## Functional tests
 ## Remote CI server configuration
@@ -12,7 +14,7 @@ The following command launches a X server with the Xvfb tool:
 ```bash
 Xvfb -extension RANDR :99 -ac -screen 0 1024x768x24 
 ```
-The the display port has to be set for the selenium server:
+Start a new console. The display port has to be set for the selenium server:
 ```bash
 export DISPLAY=:99
 ```
@@ -20,3 +22,6 @@ Finally the selenium server can be run:
 ```bash
 java -jar <selenium-jar-location>/selenium-server.jar
 ```
+# Writing tests
+## Writing unit tests
+## Writing functional tests
