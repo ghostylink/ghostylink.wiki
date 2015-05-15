@@ -6,7 +6,7 @@
 ## Functional tests
 ## Remote CI server configuration
 As a CI server does not have, in general, a GUI installed, a X server has to be used.
-First a web brower must be installed
+First a web browser must be installed
 ```bash
 apt-get install firefox
 ```
