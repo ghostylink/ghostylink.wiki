@@ -7,8 +7,8 @@ As a CI server does not have, in general, a GUI installed, a X server has to be 
 The following command launches a X server with the Xvfb tool:
 
 ```bash
-Xvfb -extension RANDR :99 -ac -screen 0 1024x768x24 ```
-
+Xvfb -extension RANDR :99 -ac -screen 0 1024x768x24 
+```
 The the display port has to be set for the selenium server:
 
 `export DISPLAY=:99`
