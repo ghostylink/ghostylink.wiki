@@ -1,7 +1,7 @@
 # Tests description
 # Launch tests
-## Curent tests results
-
+## Current tests results
+[![Build Status](http://www.kevin-remy.fr:8080/job/cakePHP-ghostylink/lastBuild/badge/icon)](http://www.kevin-remy.fr:8080/job/cakePHP-ghostylink/lastBuild/)
 ## Unit tests
 ## Functional tests
 ## Remote CI server configuration
