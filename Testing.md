@@ -2,6 +2,11 @@
 # Launch tests
 ## Current tests results
 [![Build Status](http://www.kevin-remy.fr:8080/job/cakePHP-ghostylink/lastBuild/badge/icon)](http://www.kevin-remy.fr:8080/job/cakePHP-ghostylink/lastBuild/)
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 ## Unit tests
 ## Functional tests
 ## Remote CI server configuration
