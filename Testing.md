@@ -6,8 +6,8 @@
 | Tests        | Results          | Coverage  |
 | ------------- |:-------------:| -----:|
 | Unit      | [![Build Status](http://www.kevin-remy.fr:8080/job/cakePHP-ghostylink/lastBuild/badge/icon)](http://www.kevin-remy.fr:8080/job/cakePHP-ghostylink/lastBuild/) | $1600 |
-| Functional     | N/A     |   $12 |
-| Deploy | N/A      |    $1 |
+| Functional     | N/A     |   0% |
+| Deploy | N/A      |    0% |
 ## Unit tests
 ## Functional tests
 ## Remote CI server configuration
