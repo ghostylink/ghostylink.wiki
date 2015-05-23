@@ -4,7 +4,7 @@
 | Tests        | Results          | Coverage  |
 | ------------- |:-------------:| -----:|
 | Unit      | [![Build Status](http://www.kevin-remy.fr:8080/job/cakePHP-ghostylink/lastBuild/badge/icon)](http://www.kevin-remy.fr:8080/job/cakePHP-ghostylink/lastBuild/) | 0% |
-| Functional     | N/A     |   0% |
+| Functional     | [![Build Status](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/badge/icon)](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/)   |   0% |
 | Deploy | N/A      |    0% |
 ## Unit tests
 ## Functional tests
