@@ -2,7 +2,7 @@
 # Launch tests
 ## Current tests results
 | Tests        | Results          | Coverage  | Built from Branch |
-| ------------- |:-------------:| -----:|
+| ------------- |:-------------:| -----:| -----:|
 | Unit      | [![Build Status](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_unit/badge/icon)](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_unit/) | 0% | develop |
 | Functional     | [![Build Status](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/badge/icon)](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/)   |   0% | develop |
 | Deploy | N/A      |    0% | master |
