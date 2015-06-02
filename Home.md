@@ -18,3 +18,7 @@ Welcome to the ghostylink wiki!
 
 ### Launch tests + code coverage
 `vendor/bin/phpunit --coverage-html webroot/coverage`
+
+### Revert to a commit and push it
+`git reset --hard commit_id`
+`git push -f origin branch_name`
