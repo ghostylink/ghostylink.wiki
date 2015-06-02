@@ -23,3 +23,6 @@ Welcome to the ghostylink wiki!
 `git reset --hard commit_id`
 
 `git push -f origin branch_name`
+
+### Push to a remote branch
+`git push origin local_branch:remote_branch`
