@@ -21,4 +21,5 @@ Welcome to the ghostylink wiki!
 
 ### Revert to a commit and push it
 `git reset --hard commit_id`
+
 `git push -f origin branch_name`
