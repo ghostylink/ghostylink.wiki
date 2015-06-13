@@ -7,7 +7,22 @@
 | Functional     | [![Tests results](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/badge/icon)](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/)   |[![Tests results](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_functional)](http://jenkins.ghostylink.org/job/ghostylink_functional/) | N/A | develop |
 | Deploy | N/A      | N/A |   N/A | master |
 ## Unit tests
+```bash
+./vendor/bin/phpunit --group Unit [--filter <TestClassName>]
+```
 ## Functional tests
+Make sure you have a selenium instance running. Be sure to work on the good database in bootstrap.php
+```php
+// Load an environment local configuration file.
+// You can use a file like app_local.php to provide local overrides to your
+// shared configuration.
+//Configure::load('app', 'default');
+Configure::load('app_tests', 'default');
+```
+Then run the tests:
+```bash
+./vendor/bin/phpunit --group Functional [--filter <TestClassName>]
+```
 ## Remote CI server configuration
 As a CI server does not have, in general, a GUI installed, a X server has to be used.
 First a web browser must be installed
