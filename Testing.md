@@ -5,7 +5,7 @@
 | ------------- |:-------------:| -----:| -----:| -----:|
 | Unit      | [![Build Status](http://jenkins.ghostylink.org/job/ghostylink_unit/badge/icon)](http://jenkins.ghostylink.org/job/ghostylink_unit/) |[![Build Status](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_unit)](http://jenkins.ghostylink.org/job/ghostylink_unit/) | [![Build Status](http://doc.ghostylink.org/jenkins-tests-coverage.php?project=ghostylink_unit)](http://jenkins.ghostylink.org/job/ghostylink_unit/) | develop |
 | Functional     | [![Tests results](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/badge/icon)](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/)   |[![Tests results](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_functional)](http://jenkins.ghostylink.org/job/ghostylink_functional/) | N/A | develop |
-| Deploy | N/A      | |   0% | master |
+| Deploy | N/A      | N/A |   N/A | master |
 ## Unit tests
 ## Functional tests
 ## Remote CI server configuration
