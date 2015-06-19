@@ -26,3 +26,9 @@ Welcome to the ghostylink wiki!
 
 ### Push to a remote branch
 `git push origin local_branch:remote_branch`
+
+### Selenium service configuration
+[selenium as service](http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless)
+To prevent several windows:
+`php`
+parent::shareSession(true);
