@@ -30,5 +30,6 @@ Welcome to the ghostylink wiki!
 ### Selenium service configuration
 [selenium as service](http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless)
 To prevent several windows:
-`php`
+`php
 parent::shareSession(true);
+`
