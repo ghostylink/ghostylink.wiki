@@ -44,9 +44,29 @@ Finally the selenium server can be run:
 java -jar <selenium-jar-location>/selenium-server.jar
 ```
 # Writing tests
-## Writing unit tests
-### Improve tests suite :+1: 
-Try, as far as possible, to focus improvements on non-well covered methods and on project risks
 
+You can write unit test for several reasons
+* Test Driven Development:
+The ghostylink project has been focused on code quality and testing. TDD methodology should be applied for each new features.
+* Correct a bug
+Each time a bug is reported, a unit and eventually a functional test should be added before correcting the issue. Passing the test will mean the bug is corrected
+* Improving tests suite :+1: 
+If you have spare time, you can add new test to the tests suite :). Try, as far as possible, to focus improvements on non-well covered methods and on project risks
 See current state of the tests suite on [Test suite dashboard](http://jenkins.ghostylink.org/view/ghostylink/job/ghostylink_unit/cloverphp/dashboard.html)
+
+## Writing unit tests
+You can add unit tests to check model (Entity, Links, Behavior) and controllers and views.
+If you create a new test file, do not forget to add the @group Unit instruction to inform Jenkins
+on the test type
+```php
+/**
+ * App\Controller\LinksController Test Case
+ * @group Unit 
+ * @group Controller
+ */
+class LinksControllerTest extends IntegrationTestCase
+{
+//your tests here
+}
+```
 ## Writing functional tests
