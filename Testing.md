@@ -46,11 +46,14 @@ java -jar <selenium-jar-location>/selenium-server.jar
 # Writing tests
 
 You can write unit test for several reasons
-* Test Driven Development:
+* **Test Driven Development**:
+
 The ghostylink project has been focused on code quality and testing. TDD methodology should be applied for each new features.
-* Correct a bug
+* **Correct a bug**
+
 Each time a bug is reported, a unit and eventually a functional test should be added before correcting the issue. Passing the test will mean the bug is corrected
-* Improving tests suite :+1: 
+* **Improving tests suite** :+1: 
+
 If you have spare time, you can add new test to the tests suite :). Try, as far as possible, to focus improvements on non-well covered methods and on project risks
 See current state of the tests suite on [Test suite dashboard](http://jenkins.ghostylink.org/view/ghostylink/job/ghostylink_unit/cloverphp/dashboard.html)
 
