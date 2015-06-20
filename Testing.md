@@ -45,7 +45,7 @@ java -jar <selenium-jar-location>/selenium-server.jar
 ```
 # Writing tests
 
-You can write unit test for several reasons
+You can write tests for several reasons
 * **Test Driven Development**:
 
 The ghostylink project has been focused on code quality and testing. TDD methodology should be applied for each new features.
@@ -54,11 +54,12 @@ The ghostylink project has been focused on code quality and testing. TDD methodo
 Each time a bug is reported, a unit and eventually a functional test should be added before correcting the issue. Passing the test will mean the bug is corrected
 * **Improving tests suite** :+1: 
 
-If you have spare time, you can add new test to the tests suite :). Try, as far as possible, to focus improvements on non-well covered methods and on project risks
+If you have spare time, you can add new tests to the tests suite :). Try, as far as possible, to focus improvements on non-well covered methods and on project risks
+
 See current state of the tests suite on [Test suite dashboard](http://jenkins.ghostylink.org/view/ghostylink/job/ghostylink_unit/cloverphp/dashboard.html)
 
 ## Writing unit tests
-You can add unit tests to check model (Entity, Links, Behavior) and controllers and views.
+You can add unit tests to check models (Entity, Links, Behavior), controllers and views.
 If you create a new test file, do not forget to add the @group Unit instruction to inform Jenkins
 on the test type
 ```php
@@ -73,3 +74,16 @@ class LinksControllerTest extends IntegrationTestCase
 }
 ```
 ## Writing functional tests
+Ghostylink functional tests use the [selenium](http://docs.seleniumhq.org/) technology. 
+In order to make test maintenance easier, please use the [selenium IDE](http://docs.seleniumhq.org/projects/ide/) and the [php formatter](https://addons.mozilla.org/en-US/firefox/addon/selenium-ide-php-formatters/) add-on to write and export tests in the PHPUnit format. 
+As for unit test, do not forget to set to @group directive to Unit.
+/**
+ * @group Functional
+ * @group Link 
+ */
+class LinksTest extends PHPUnit_Extensions_SeleniumTestCase
+{
+    public function testView() {
+        //Selenium IDE generated code here
+    }
+}
