@@ -43,7 +43,7 @@ Finally the selenium server can be run:
 ```bash
 java -jar <selenium-jar-location>/selenium-server.jar
 ```
-You can also choose to set selenium as a service for more robustness. See the Pieter Vogelaar tutorial to do this.
+You can also choose to set selenium as a service for more robustness. See the[Pieter Vogelaar](http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless) tutorial to do this.
 
 # Writing tests
 
