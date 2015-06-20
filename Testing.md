@@ -6,8 +6,8 @@
 | Deploy | [![Build Status](http://jenkins.ghostylink.org/job/ghostylink_deploy/badge/icon)](http://jenkins.ghostylink.org/job/ghostylink_deploy/)     | N/A | master |
 
 # Tests description
+![CI process](http://www.kevin-remy.fr/ghostylink/doc/ci-process.svg)
 # Launch tests
-
 ## Unit tests
 ```bash
 ./vendor/bin/phpunit --group Unit [--filter <TestClassName>]
