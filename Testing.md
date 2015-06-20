@@ -1,8 +1,8 @@
 # Current tests results
-| Tests        | Results          | Details | Coverage  | Built from Branch |
-| ------------- |:-------------:| -----:| -----:| -----:|
-| Unit      | [![Build Status](http://jenkins.ghostylink.org/job/ghostylink_unit/badge/icon)](http://jenkins.ghostylink.org/job/ghostylink_unit/) |[![Build Status](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_unit#2)](http://jenkins.ghostylink.org/job/ghostylink_unit/#1) | [![Build Status](http://doc.ghostylink.org/jenkins-tests-coverage.php?project=ghostylink_unit)](http://jenkins.ghostylink.org/job/ghostylink_unit/) | develop |
-| Functional     | [![Tests results](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/badge/icon)](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/)   |[![Tests results](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_functional)](http://jenkins.ghostylink.org/job/ghostylink_functional/) | N/A | develop |
+| Tests        | Results          | Details | Built from Branch |
+| ------------- |:-------------:| -----:| -----:|
+| Unit      | [![Build Status](http://jenkins.ghostylink.org/job/ghostylink_unit/badge/icon)](http://jenkins.ghostylink.org/job/ghostylink_unit/) |[![Build Status](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_unit#2)](http://jenkins.ghostylink.org/job/ghostylink_unit/#1)  [![Build Status](http://doc.ghostylink.org/jenkins-tests-coverage.php?project=ghostylink_unit)](http://jenkins.ghostylink.org/job/ghostylink_unit/) | develop |
+| Functional     | [![Tests results](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/badge/icon)](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/)   |[![Tests results](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_functional)](http://jenkins.ghostylink.org/job/ghostylink_functional/)  N/A | develop |
 | Deploy | N/A      | N/A |   N/A | master |
 
 # Tests description
