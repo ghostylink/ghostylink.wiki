@@ -46,6 +46,7 @@ java -jar <selenium-jar-location>/selenium-server.jar
 # Writing tests
 ## Writing unit tests
 ### Improve tests suite :+1: 
-Try, as far as possible, to do improvements on non-well covered method and on project risks
-[Test suite dashboard](http://jenkins.ghostylink.org/view/ghostylink/job/ghostylink_unit/cloverphp/dashboard.html)
+Try, as far as possible, to focus improvements on non-well covered methods and on project risks
+
+See current state of the tests suite on [Test suite dashboard](http://jenkins.ghostylink.org/view/ghostylink/job/ghostylink_unit/cloverphp/dashboard.html)
 ## Writing functional tests
