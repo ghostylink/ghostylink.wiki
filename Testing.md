@@ -5,7 +5,7 @@
 | Functional     | [![Tests results](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/badge/icon)](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/)   |[![Tests results](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_functional#43)](http://jenkins.ghostylink.org/job/ghostylink_functional/)  [![Brower](http://doc.ghostylink.org/jenkins-selenium-firefox.php)](http://jenkins.ghostylink.org/job/ghostylink_functional/) | develop |
 | Deploy | [![Build Status](http://jenkins.ghostylink.org/job/ghostylink_deploy/badge/icon)](http://jenkins.ghostylink.org/job/ghostylink_deploy/)     | N/A | master |
 
-You can see CI process details here: [jenkins.ghostylink.org](http://jenkins.ghostylink.org)
+You can see CI process details here: [jenkins.ghostylink.org](http://jenkins.ghostylink.org/view/ghostylink/)
 # Tests description
 ![CI process](http://www.kevin-remy.fr/ghostylink/doc/ci-process.svg)
 # Launch tests
