@@ -77,6 +77,7 @@ class LinksControllerTest extends IntegrationTestCase
 Ghostylink functional tests use the [selenium](http://docs.seleniumhq.org/) technology. 
 In order to make test maintenance easier, please use the [selenium IDE](http://docs.seleniumhq.org/projects/ide/) and the [php formatter](https://addons.mozilla.org/en-US/firefox/addon/selenium-ide-php-formatters/) add-on to write and export tests in the PHPUnit format. 
 As for unit test, do not forget to set to @group directive to Unit.
+```php
 /**
  * @group Functional
  * @group Link 
@@ -87,3 +88,4 @@ class LinksTest extends PHPUnit_Extensions_SeleniumTestCase
         //Selenium IDE generated code here
     }
 }
+```
