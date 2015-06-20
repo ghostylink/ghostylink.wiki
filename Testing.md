@@ -31,7 +31,7 @@ First a web browser must be installed
 ```bash
 apt-get install firefox
 ```
-The following command launches a X server with the Xvfb tool:
+The following command launches a virtual screen with the Xvfb tool:
 ```bash
 Xvfb -extension RANDR :99 -ac -screen 0 1024x768x24 
 ```
@@ -43,10 +43,12 @@ Finally the selenium server can be run:
 ```bash
 java -jar <selenium-jar-location>/selenium-server.jar
 ```
+You can also choose to set selenium as a service for more robustness. See the Pieter Vogelaar tutorial to do this.
+
 # Writing tests
 
 You can write tests for several reasons
-* **Test Driven Development**:
+* **Tests Driven Development**:
 
 The ghostylink project has been focused on code quality and testing. TDD methodology should be applied for each new features.
 * **Correct a bug**
@@ -70,13 +72,13 @@ on the test type
  */
 class LinksControllerTest extends IntegrationTestCase
 {
-//your tests here
+    //your tests here
 }
 ```
 ## Writing functional tests
 Ghostylink functional tests use the [selenium](http://docs.seleniumhq.org/) technology. 
 In order to make test maintenance easier, please use the [selenium IDE](http://docs.seleniumhq.org/projects/ide/) and the [php formatter](https://addons.mozilla.org/en-US/firefox/addon/selenium-ide-php-formatters/) add-on to write and export tests in the PHPUnit format. 
-As for unit test, do not forget to set to @group directive to Unit.
+As for unit tests, do not forget to set to @group directive to Functional.
 ```php
 /**
  * @group Functional
