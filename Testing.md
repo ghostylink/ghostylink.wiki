@@ -3,7 +3,7 @@
 | ------------- |:-------------:|:-----:|:-----:|
 | Unit      | [![Build Status](http://jenkins.ghostylink.org/job/ghostylink_unit/badge/icon)](http://jenkins.ghostylink.org/job/ghostylink_unit/) |[![Build Status](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_unit)](http://jenkins.ghostylink.org/job/ghostylink_unit/)  [![Build Status](http://doc.ghostylink.org/jenkins-tests-coverage.php?project=ghostylink_unit)](http://jenkins.ghostylink.org/job/ghostylink_unit/) | develop |
 | Functional     | [![Tests results](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/badge/icon)](http://www.kevin-remy.fr:8080/view/ghostylink/job/ghostylink_functional/)   |[![Tests results](http://doc.ghostylink.org/jenkins-tests-result.php?project=ghostylink_functional)](http://jenkins.ghostylink.org/job/ghostylink_functional/)  [![Brower](http://doc.ghostylink.org/jenkins-selenium-firefox.php)](http://jenkins.ghostylink.org/job/ghostylink_functional/) | develop |
-| Deploy | [![Build Status](http://jenkins.ghostylink.org/job/ghostylink_deploy/badge/icon)](http://jenkins.ghostylink.org/job/ghostylink_deploy/)     | N/A |   N/A | master |
+| Deploy | [![Build Status](http://jenkins.ghostylink.org/job/ghostylink_deploy/badge/icon)](http://jenkins.ghostylink.org/job/ghostylink_deploy/)     | N/A | master |
 
 # Tests description
 # Launch tests
@@ -43,7 +43,7 @@ Finally the selenium server can be run:
 ```bash
 java -jar <selenium-jar-location>/selenium-server.jar
 ```
-You can also choose to set selenium as a service for more robustness. See the[Pieter Vogelaar](http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless) tutorial to do this.
+You can also choose to set selenium as a service for more robustness. See the [Pieter Vogelaar tutorial](http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless) to do this.
 
 # Writing tests
 
