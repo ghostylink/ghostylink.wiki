@@ -1,10 +1,10 @@
-Some useful command for the project contributors
-#Generating code
+Some useful commands for the project contributors
+#Generate code
 Generate model, controller and template + tests structure
 ```bash
 bin/cake bake all links
 ```
-#Managing data base
+#Manage data base
 
 Create a migration file called "migrationName"
 ```bash
