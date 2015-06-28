@@ -10,6 +10,7 @@ used for hot fixes version
 1.2
 * Enable / Disable link
 * Component : captcha, date
+
 # Version 0.*
 1.0-RC2. Correct final bug before v1.0 [✔] <br/>
 1.0-RC1. Number of view limit and time limit [✔]<br/>
