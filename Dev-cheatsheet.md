@@ -1,0 +1,25 @@
+Some useful command for the project contributors
+#Generating code
+Generate model, controller and template + tests structure
+```bash
+bin/cake bake all links
+```
+#Managing data base
+
+Create a migration file called "migrationName"
+```bash
+./bin/cake bake migration migrationName field1:field1_type
+```
+Apply the created migrations
+```bash
+./bin/cake migrations migrate
+```
+#Git
+Push to a remote branch
+```bash
+git push origin local_branch:remote_branch
+```
+#Tests
+```bash
+./vendor/bin/phpunit [--group Unit|Functional] [--filter MyTest] --coverage-html coverage
+```
