@@ -11,7 +11,7 @@ used for hot fixes version
 * Enable / Disable link
 * Component : captcha, date
 # Version 0.*
-1.0-RC2. Correct final bug before v1.0 [OK]<br/>
-1.0-RC1. Number of view limit and time limit [OK]<br/>
-0.2. Random token generation [OK]<br/>
-0.1. Link generation without expiration [OK]<br/>
+1.0-RC2. Correct final bug before v1.0 ✔ <br/>
+1.0-RC1. Number of view limit and time limit ✔<br/>
+0.2. Random token generation ✔ <br/>
+0.1. Link generation without expiration ✔ <br/>
