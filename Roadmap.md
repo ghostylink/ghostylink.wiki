@@ -1,5 +1,5 @@
-All release version have the following format :**x.y.z**. <br/>
-x and y are used to tag new features. The z digit is used for hot fixes version 
+All release versions have the following format :**x.y.z**. <br/>
+x and y are used to tag new features. The z digit is used for hot fixes versions
 # Version 1.*
 **1.1.** User registration/authentication / Link belongs to the authenticate user / history <br/>
 **1.2**. Enable / Disable link Component : captcha, date
