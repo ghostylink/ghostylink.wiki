@@ -7,7 +7,7 @@
 
 You can see CI process details here: [jenkins.ghostylink.org](http://jenkins.ghostylink.org/view/ghostylink/)
 # Tests description
-![CI process](http://www.kevin-remy.fr/ghostylink/doc/ci-process.svg)
+![CI process](http://doc.ghostylink.org.fr/ghostylink/doc/ci-process.svg)
 # Launch tests
 ## Unit tests
 ```bash
