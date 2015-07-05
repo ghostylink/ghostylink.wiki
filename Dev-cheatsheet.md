@@ -4,6 +4,10 @@ Generating model, controller and template + tests structure
 ```bash
 bin/cake bake all links
 ```
+Build compressed and minimized css/javascript
+```bash
+./bin/cake asset_compress.asset_compress build
+```
 #Managing data base
 
 Create a migration file called "migrationName"
