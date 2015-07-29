@@ -35,7 +35,8 @@ sudo docker build -t beljul/ghostylink .
 ```
 Launch the container
 ```bash
-docker run -d -p 8765:8765 beljul/ghostylink
+docker run -d -p 9999:80 beljul/ghostylink
+http://localhost:9999
 ```
 Push image to the online hub registry
 ```bash
