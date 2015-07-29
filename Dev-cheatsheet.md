@@ -33,10 +33,11 @@ Build docker image from Dockerfile when you are inside Docker directory
 ```bash
 sudo docker build -t beljul/ghostylink .
 ```
-Push image to the registry
-```bash
-docker push beljul/ghostylink
-```
 Launch the container
 ```bash
 docker run -d -p 8765:8765 beljul/ghostylink
+```
+Push image to the online hub registry
+```bash
+docker push beljul/ghostylink
+```
