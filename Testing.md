@@ -28,9 +28,10 @@ Then run the tests:
 ```
 ## Remote CI server configuration
 As a CI server does not have, in general, a GUI installed, a X server has to be used.
-First a web browser must be installed
+First a web browser must be installed and create a profile for selenium tests
 ```bash
 apt-get install firefox
+firefox -CreateProfile selenium
 ```
 The following command launches a virtual screen with the Xvfb tool:
 ```bash
@@ -40,9 +41,9 @@ Start a new console. The display port has to be set for the selenium server:
 ```bash
 export DISPLAY=:99
 ```
-Finally the selenium server can be run: 
+Finally the selenium server can be run as a node: 
 ```bash
-java -jar <selenium-jar-location>/selenium-server.jar
+java -jar <selenium-jar-location>/selenium-server-standalone.jar -role node -hub http://jenkins.ghostylink.org:4444/grid/register -firefoxProfileTemplate <profile_location>
 ```
 You can also choose to set selenium as a service for more robustness. See the [Pieter Vogelaar tutorial](http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless) to do this.
 
