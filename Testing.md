@@ -43,7 +43,8 @@ export DISPLAY=:99
 ```
 Finally the selenium server can be run as a node: 
 ```bash
-java -jar <selenium-jar-location>/selenium-server-standalone.jar -role node -hub http://jenkins.ghostylink.org:4444/grid/register -firefoxProfileTemplate <profile_location>
+java -jar <selenium-jar-location>/selenium-server-standalone.jar -role node -hub 
+          http://jenkins.ghostylink.org:4444/grid/register -firefoxProfileTemplate <profile_location>
 ```
 You can also choose to set selenium as a service for more robustness. See the [Pieter Vogelaar tutorial](http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless) to do this.
 
