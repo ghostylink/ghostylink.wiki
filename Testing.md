@@ -89,7 +89,7 @@ As for unit tests, do not forget to set to @group directive to Functional.
  * @group Functional
  * @group Link 
  */
-class LinksTest extends PHPUnit_Extensions_SeleniumTestCase
+class LinksTest extends FunctionalTest
 {
     public function testView() {
         //Selenium IDE generated code here
