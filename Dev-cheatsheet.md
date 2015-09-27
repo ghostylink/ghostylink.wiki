@@ -25,7 +25,7 @@ git push origin local_branch:remote_branch
 ```
 #Tests
 ```bash
-./vendor/bin/phpunit [--group Unit|Functional] [--filter MyTest]
+./vendor/bin/phpunit [--group Unit|Functional|Quality] [--filter MyTest]
                      [--coverage-html coverage]
 ```
 #Docker
