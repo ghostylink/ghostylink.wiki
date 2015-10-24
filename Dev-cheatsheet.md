@@ -18,6 +18,7 @@ Apply the created migrations
 ```bash
 ./bin/cake migrations migrate
 ```
+Do not forget to check if the rollback action work too
 #Git
 Push to a remote branch
 ```bash
