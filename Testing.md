@@ -10,6 +10,11 @@ You can see CI process details here: [jenkins.ghostylink.org](http://jenkins.gho
 # Tests description
 ![CI process](http://doc.ghostylink.org/ci-process.svg)
 # Launch tests
+In order to write database schema only one time, tests use a copy of a template database schema generated from the migrations.
+To initialize this template:
+* create a database named tests `ghostylink_test_template` (or other value you specified in the `app_tests.php` file for the `test_schema` datasource configuration).
+* Launch the command : `./bin/cake migrations migrate --connection=test_schema`
+
 ## Unit tests
 ```bash
 ./vendor/bin/phpunit --group Unit [--filter <TestClassName>]
