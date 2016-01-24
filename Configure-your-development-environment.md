@@ -3,8 +3,9 @@
 | Package name  | Description | 
 | ------------- |:-------------:| 
 | `apache`     | Web server | 
-| `mysql` | Database server| 
+| `mysql` | Database server|
 | `php` | Web programing language| 
+|`php-intl`|Required to run CakePHP|
 | `git` | source control manager|
 
 ## Optional packages
@@ -15,12 +16,12 @@
 
 # Configuring your git access
 ```bash
-# Generate your ssh key and PUT a passphrase
+# Generate your ssh key and PUT a pass-phrase
 ssh-keygen
 ls ~/.ssh/
 id_rsa  id_rsa.pub  known_hosts
-# Configure your email address (here globally put you can also define one per repository).<br/>
-# Put the email adress used to register in Github
+# Configure your email address (here globally but can be per repository).
+# (Put an email address known by GitHub)
 git config --global user.email "my-super-email@host.org"
 ```
 Put the value of the id_rsa.pub in your github account SSH Keys settings
@@ -35,10 +36,31 @@ git push
 ```
 You should see in github your new commit with the corresponding user account
 
+# 
+
+# Configuring the MySQL database
+* Create a local user `ghostylink`.
+
+For simplicity the user could have all right on the following databases. <br/>
+Be sure to put databases character encoding set to `utf8_general_ci`
+* Create a development database `ghostylink`. 
+* Create a tests database `ghostylink_test` 
+* Create a tests template database `ghostylink_test_tempalte`
+
+Initialize databases schema:
+
+
 # Configuring your IDE
 ## Netbeans configuration (8.1)
 First you may want to install the following NetBeans plugins : `cakePHP, git`.<br/>
 You can do it in the interface with `Tools -> Plugins`
+
+### Clone repository
+In `Team -> Git -> Clone` specify the following url : <br/>
+`github.com:ghostylink/ghostylink.git`
+use the authentication with ssh key
+
+
 
 
 
