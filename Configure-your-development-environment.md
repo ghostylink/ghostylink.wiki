@@ -2,7 +2,6 @@
 ## Required packages
 | Package name  | Description | 
 | ------------- |:-------------:| 
-| `apache`     | Web server | 
 | `mysql` | Database server|
 | `php` | Web programing language| 
 |`php-intl`|Required to run CakePHP|
@@ -11,6 +10,7 @@
 ## Optional packages
 | Package name  | Description | 
 | ------------- |:-------------:| 
+| `apache`     | Web server | 
 | `phpmyadmin` | Web interface to manage your mysql database| 
 | `maildev` | A basic smtp server to catch mails sent in development mode|
 
@@ -98,8 +98,10 @@ using database ghostylink
 
  == 20150418150254 AddTokenToLinks: migrating
  == 20150418150254 AddTokenToLinks: migrated 0.6753s
+```
 
 2. Initialize schema for testing
+
 ```php
 //Configure::load('app', 'default');
 Configure::load('app_tests', 'default');
@@ -107,7 +109,15 @@ Configure::load('app_tests', 'default');
 and run the following command
 ```bash
 ./bin/cake migrations migrate -c test_schema
+```
+You can now back to the `app` configuration
 
+# Checking configuration
+# Launch the development server
+```bash
+./bin/cake server &
+```
+Got to this address [http://localhost:8765/check-config](http://localhost:8765/check-config) everything should be green.
 # Configuring your IDE
 ## Netbeans configuration (8.1)
 
