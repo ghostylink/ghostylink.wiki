@@ -133,10 +133,13 @@ use the authentication with ssh key
 
 ### Configuring coding style checker
 Install the [phpcsmd plugin](http://plugins.netbeans.org/plugin/42434/phpcsmd). 
-In `Tools -> Options -> PHP -> PHPCSM` :
-* Check `update on save` and `check file on open`
+In `Tools -> Options -> PHP -> PHPCSMD` :
+* Activate `update on save` and `check file on open` options
 * Check the PHPCS checkbox
-Put <path-to-ghostylink>/vendor/bin/phpcs and use the PSR2 standard
+* Put <path-to-ghostylink>/vendor/bin/phpcs 
+* Use the PSR2 standard
+
+### Configuring test runner
 
 
 
