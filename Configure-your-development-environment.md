@@ -13,6 +13,7 @@
 | `apache`     | Web server | 
 | `phpmyadmin` | Web interface to manage your mysql database| 
 | `maildev` | A basic smtp server to catch mails sent in development mode|
+| `docker` | Platform to build, ship, and run distributed applications |
 
 # Configuring your git access
 ```bash
@@ -72,7 +73,7 @@ using environment default
    down  20150404212928  CreateLinks 
    down  20150418150254  AddTokenToLinks 
 ```
-1. To initialize the development databases schema :
+To initialize the **development** databases schema :
 Check in the `config/boostrap.php`
 ```php
 Configure::load('app', 'default');
@@ -100,7 +101,7 @@ using database ghostylink
  == 20150418150254 AddTokenToLinks: migrated 0.6753s
 ```
 
-2. Initialize schema for testing
+Initialize schema **for testing**
 
 ```php
 //Configure::load('app', 'default');
@@ -113,7 +114,7 @@ and run the following command
 You can now back to the `app` configuration
 
 # Checking configuration
-# Launch the development server
+Launch the development server
 ```bash
 ./bin/cake server &
 ```
@@ -129,6 +130,10 @@ You can do it in the interface with `Tools -> Plugins`
 In `Team -> Git -> Clone` specify the following url : <br/>
 `github.com:ghostylink/ghostylink.git`
 use the authentication with ssh key
+
+### Configuring coding style checker
+In `Tools -> Options -> PHP -> Code Analysis -> Code Sniffer
+Put <path-to-ghostylink>/vendor/bin/phpcs and use the PSR2 standard
 
 
 
