@@ -99,9 +99,19 @@ using database ghostylink
  == 20150418150254 AddTokenToLinks: migrating
  == 20150418150254 AddTokenToLinks: migrated 0.6753s
 
+2. Initialize schema for testing
+```php
+//Configure::load('app', 'default');
+Configure::load('app_tests', 'default');
+```
+and run the following command
+```bash
+./bin/cake migrations migrate -c test_schema
 
 # Configuring your IDE
 ## Netbeans configuration (8.1)
+
+### Usefull netbeans plugin
 First you may want to install the following NetBeans plugins : `cakePHP, git`.<br/>
 You can do it in the interface with `Tools -> Plugins`
 
