@@ -44,6 +44,7 @@ php composer.phar --version
 php composer.phar update
 ```
 # Configuring the MySQL database
+## Create a mysql user for ghostlyink and the databases
 * Create a local user `ghostylink`.
 
 For simplicity the user could have all right on the following databases. <br/>
@@ -52,7 +53,51 @@ Be sure to put databases character encoding set to `utf8_general_ci`
 * Create a tests database `ghostylink_test` 
 * Create a tests template database `ghostylink_test_tempalte`
 
-Initialize databases schema:
+## Initialize databases schema
+At this moment you should see something like:
+```bash
+./bin/cake migrations status
+
+Welcome to CakePHP v3.1.8 Console
+---------------------------------------------------------------
+App : src
+Path: /home/kremy/Developments/web/ghostylink/src/
+PHP : 5.6.17
+---------------------------------------------------------------
+using migration path /home/kremy/Developments/web/ghostylink/config/Migrations
+using environment default
+
+ Status  Migration ID    Migration Name 
+-----------------------------------------
+   down  20150404212928  CreateLinks 
+   down  20150418150254  AddTokenToLinks 
+```
+1. To initialize the development databases schema :
+Check in the `config/boostrap.php`
+```php
+Configure::load('app', 'default');
+//Configure::load('app_tests', 'default');
+```
+and run the following command
+```bash
+./bin/cake migrations migrate
+
+Welcome to CakePHP v3.1.8 Console
+---------------------------------------------------------------
+App : src
+Path: /home/kremy/Developments/web/ghostylink/src/
+PHP : 5.6.17
+---------------------------------------------------------------
+using migration path /home/kremy/Developments/web/ghostylink/config/Migrations
+using environment default
+using adapter mysql
+using database ghostylink
+
+ == 20150404212928 CreateLinks: migrating
+ == 20150404212928 CreateLinks: migrated 0.2401s
+
+ == 20150418150254 AddTokenToLinks: migrating
+ == 20150418150254 AddTokenToLinks: migrated 0.6753s
 
 
 # Configuring your IDE
