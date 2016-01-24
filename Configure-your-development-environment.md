@@ -36,7 +36,9 @@ git push
 ```
 You should see in github your new commit with the corresponding user account
 
-# 
+# Install project dependencies
+First get composer at [https://getcomposer.org/download/](https://getcomposer.org/download/)
+You should then be able to launch `php composer.phar update` in your project directory
 
 # Configuring the MySQL database
 * Create a local user `ghostylink`.
