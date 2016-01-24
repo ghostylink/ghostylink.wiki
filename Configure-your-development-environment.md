@@ -132,7 +132,10 @@ In `Team -> Git -> Clone` specify the following url : <br/>
 use the authentication with ssh key
 
 ### Configuring coding style checker
-In `Tools -> Options -> PHP -> Code Analysis -> Code Sniffer
+Install the [phpcsmd plugin](http://plugins.netbeans.org/plugin/42434/phpcsmd). 
+In `Tools -> Options -> PHP -> PHPCSM` :
+* Check `update on save` and `check file on open`
+* Check the PHPCS checkbox
 Put <path-to-ghostylink>/vendor/bin/phpcs and use the PSR2 standard
 
 
