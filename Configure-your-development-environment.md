@@ -39,13 +39,13 @@ You should see in github your new commit with the corresponding user account
 
 # Install project dependencies
 First get composer at [https://getcomposer.org/download/](https://getcomposer.org/download/)
-You should then be able to launch the following commands in your in your project directory
+You should then be able to launch the following commands in your project directory
 ```bash
 php composer.phar --version
 php composer.phar update
 ```
 # Configuring the MySQL database
-## Create a mysql user for ghostlyink and the databases
+## Create a mysql user and databases
 * Create a local user `ghostylink`.
 
 For simplicity the user could have all right on the following databases. <br/>
