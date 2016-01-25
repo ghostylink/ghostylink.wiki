@@ -28,7 +28,7 @@ git config --global user.email "my-super-email@host.org"
 Put the value of the id_rsa.pub in your github account SSH Keys settings
 
 ```bash
-git clone git@github.com:ghostylink/ghostylink.git
+git clone git@github.com:ghostylink/ghostylink.git && cd ghostylink
 echo "This is a test from $(git config user.email)"  >> test-git.txt
 git add test-git.txt
 git commit -m "Test git connection"
