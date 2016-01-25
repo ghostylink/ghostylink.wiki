@@ -148,7 +148,7 @@ On the project properties in the test section / PHPUnit:
  
 On a test directory, `Right click -> run tests`
 
-**Note** : We will have first the following error displayed:
+**Note** : You may have first the following error displayed:
 ```bash
 PHP Fatal error:  Trait 'Aura\Framework\Test\WiringAssertionsTrait' not found ...
 ```
