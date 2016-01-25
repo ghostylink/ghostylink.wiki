@@ -140,6 +140,19 @@ In `Tools -> Options -> PHP -> PHPCSMD` :
 * Use the PSR2 standard
 
 ### Configuring test runner
+#### Unit test
+#### Selenium tests
+Download the latest version of selenium standalone jar [here](http://www.seleniumhq.org/download/). <br/>
+On the service tab:
+* Right click on the selenium item. 
+* Put pass to your selenium jar.
+* Start the service
+
+On the project:
+* Right click on `Run Selenium tests`.
+* Configure selenium test location to `tests/TestCase/Selenium`
+
+**Note**: To pass all the tests you will need the `maildev` tool to catch emails sending.
 
 
 
