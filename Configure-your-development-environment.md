@@ -141,6 +141,19 @@ In `Tools -> Options -> PHP -> PHPCSMD` :
 
 ### Configuring test runner
 #### Unit test
+On the project properties in the test section / PHPUnit:
+* Use a bootstrap file <ghostylink-dir>/tests/bootstrap.php
+* Use a custom XML file <ghostylink-dir>/PHPUnitconfig.xml
+* Use custom PHPUnit script <ghostylink-dir>/vendor/bin/phpunit 
+ 
+On a test directory, `Right click -> run tests`
+
+**Note** : We will have first the following error displayed:
+```bash
+PHP Fatal error:  Trait 'Aura\Framework\Test\WiringAssertionsTrait' not found ...
+```
+It is an issue using `./vedor/bin/phpunit . ` command. Rerun test with the icon will perform the desired tests.
+ 
 #### Selenium tests
 Download the latest version of selenium standalone jar [here](http://www.seleniumhq.org/download/). <br/>
 On the service tab:
