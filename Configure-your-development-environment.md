@@ -118,7 +118,7 @@ Launch the development server
 ```bash
 ./bin/cake server &
 ```
-Got to this address [http://localhost:8765/check-config](http://localhost:8765/check-config) everything should be green.
+Go to this address [http://localhost:8765/check-config](http://localhost:8765/check-config) everything should be green.
 # Configuring your IDE
 ## Netbeans configuration (8.1)
 
