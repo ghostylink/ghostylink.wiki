@@ -55,6 +55,9 @@ java -jar <selenium-jar-location>/selenium-server-standalone.jar
           -firefoxProfileTemplate <profile_location>
 ```
 You can also choose to set selenium as a service for more robustness. See the [Pieter Vogelaar tutorial](http://pietervogelaar.nl/ubuntu-14-04-install-selenium-as-service-headless) to do this.
+## Jenkins configuration
+In order to view static coverage files set the system propertyto
+System.setProperty("hudson.model.DirectoryBrowserSupport.CSP", "")
 
 # Writing tests
 
